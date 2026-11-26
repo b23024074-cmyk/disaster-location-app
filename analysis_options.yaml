@@ -7,6 +7,20 @@
 
 # The following line activates a set of recommended lints for Flutter apps,
 # packages, and plugins designed to encourage good coding practices.
+analyzer:
+  exclude:
+    - build/**
+    # This is a retained Git checkout, not part of the active app. Its
+    # package_config.json contains cache paths from another machine.
+    - disaster-location-app/**
+    # This is a second checkout used as a reference, not part of this app.
+    - disaster-location-app-upstream/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
 include: package:flutter_lints/flutter.yaml
 
 linter:

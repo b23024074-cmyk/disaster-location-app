@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "537300321237",
-    "project_id": "disaster-location-app",
-    "storage_bucket": "disaster-location-app.firebasestorage.app"
+    "project_number": "28349591057",
+    "project_id": "yambaru-last-signal-2",
+    "storage_bucket": "yambaru-last-signal-2.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:537300321237:android:4066cdfa640b6172fe735c",
+        "mobilesdk_app_id": "1:28349591057:android:1f3a8cd01e1680eec40bb0",
         "android_client_info": {
-          "package_name": "com.example.my_app"
+          "package_name": "com.example.myapp"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAQR5nnlnwZ-cv6_m-joIeudkyZCGpOiEU"
+          "current_key": "AIzaSyA3ZbosyhlYIKWdJxH8zZl-aBwDqjLmN70"
         }
       ],
       "services": {
